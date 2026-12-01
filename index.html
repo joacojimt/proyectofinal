@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Académico</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="header__logo">
+            <h1 class="header__titulo">SISTEMA ACADÉMICO</h1>
+        </div>
+
+        <nav class="header__nav">
+            <ul class="header__lista">
+
+                <li class="header__item">
+                    <a href="#inicio" class="header__enlace">
+                        <i class="fa-solid fa-table-cells-large header__icono header__icono--negro"></i>
+                        Inicio
+                    </a>
+                </li>
+
+                <li class="header__item">
+                    <a href="#estudiantes" class="header__enlace">
+                        <i class="fa-solid fa-user header__icono header__icono--verde"></i>
+                        Estudiantes
+                    </a>
+                </li>
+
+                <li class="header__item">
+                    <a href="#carreras" class="header__enlace">
+                        <i class="fa-solid fa-graduation-cap header__icono header__icono--morado"></i>
+                        Carreras
+                    </a>
+                </li>
+
+                <li class="header__item">
+                    <a href="#inscripciones" class="header__enlace">
+                        <i class="fa-solid fa-clipboard header__icono header__icono--naranja"></i>
+                        Inscripciones
+                    </a>
+                </li>
+
+                <li class="header__item">
+                    <a href="#reportes" class="header__enlace">
+                        <i class="fa-solid fa-chart-simple header__icono header__icono--rojo"></i>
+                        Reportes
+                    </a>
+                </li>
+
+            </ul>
+
+            <a href="#configuracion" class="header__enlace header__enlace--config">
+                <i class="fa-solid fa-gear header__icono header__icono--gris"></i>
+                Configuración
+            </a>
+        </nav>
+
+    </header>
+
+    <main class="contenido">
+
+        <div class="pagina" id="inicio">
+            <section class="bienvenida">
+                <h2 class="bienvenida__titulo">Bienvenido al Sistema Académico</h2>
+            </section>
+
+            <section class="estadisticas">
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Estudiantes</p>
+                    <p class="estadisticas__numero">2486</p>
+                </article>
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Carreras</p>
+                    <p class="estadisticas__numero">12</p>
+                </article>
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Inscripciones</p>
+                    <p class="estadisticas__numero">356</p>
+                </article>
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Docentes</p>
+                    <p class="estadisticas__numero">87</p>
+                </article>
+
+            </section>
+
+            <section class="accesos">
+
+                <article class="accesos__tarjeta">
+                    <h3 class="accesos__titulo">Registrar estudiante</h3>
+                    <p class="accesos__texto">Acceso rápido al módulo.</p>
+                    <a href="#estudiantes" class="accesos__boton">Registrar</a>
+                </article>
+
+                <article class="accesos__tarjeta">
+                    <h3 class="accesos__titulo">Consultar estudiantes</h3>
+                    <p class="accesos__texto">Acceso rápido al módulo.</p>
+                    <a href="#estudiantes" class="accesos__boton">Consultar</a>
+                </article>
+
+                <article class="accesos__tarjeta">
+                    <h3 class="accesos__titulo">Registrar carrera</h3>
+                    <p class="accesos__texto">Acceso rápido al módulo.</p>
+                    <a href="#carreras" class="accesos__boton">Nueva</a>
+                </article>
+
+                <article class="accesos__tarjeta">
+                    <h3 class="accesos__titulo">Nueva inscripción</h3>
+                    <p class="accesos__texto">Acceso rápido al módulo.</p>
+                    <a href="#inscripciones" class="accesos__boton">Inscribir</a>
+                </article>
+
+            </section>
+
+    
+        </div>
+
+        <div class="pagina" id="estudiantes">
+            <section class="bienvenida">
+                <h2 class="bienvenida__titulo">Estudiantes</h2>
+            </section>
+
+            <section class="estadisticas">
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Total</p>
+                    <p class="estadisticas__numero">2486</p>
+                </article>
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Activos</p>
+                    <p class="estadisticas__numero">2310</p>
+                </article>
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Nuevos este mes</p>
+                    <p class="estadisticas__numero">48</p>
+                </article>
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Egresados</p>
+                    <p class="estadisticas__numero">128</p>
+                </article>
+
+            </section>
+
+            <section class="seccion">
+                <h3 class="seccion__titulo">Registrar estudiante</h3>
+                <form class="formulario" action="#" method="post">
+
+                    <div class="formulario__campo">
+                        <label class="formulario__etiqueta" for="est-nombre">Nombre completo</label>
+                        <input class="formulario__entrada" type="text" id="est-nombre" name="nombre" required minlength="3" placeholder="Ej: Juan Pérez">
+                    </div>
+
+                    <div class="formulario__campo">
+                        <label class="formulario__etiqueta" for="est-carnet">Carnet</label>
+                        <input class="formulario__entrada" type="text" id="est-carnet" name="carnet" required pattern="[0-9]{6,10}" title="Solo números, de 6 a 10 dígitos" placeholder="Ej: 20240001">
+                    </div>
+
+                    <div class="formulario__campo">
+                        <label class="formulario__etiqueta" for="est-carrera">Carrera</label>
+                        <select class="formulario__entrada" id="est-carrera" name="carrera"><option>Ingeniería de Sistemas</option><option>Derecho</option><option>Medicina</option><option>Administración</option></select>
+                    </div>
+
+                    <div class="formulario__campo">
+                        <label class="formulario__etiqueta" for="est-correo">Correo</label>
+                        <input class="formulario__entrada" type="email" id="est-correo" name="correo" required placeholder="Ej: juan@correo.com">
+                    </div>
+
+                    <button class="formulario__boton" type="submit">Registrar estudiante</button>
+                </form>
+            </section>
+
+            <section class="seccion">
+                <h3 class="seccion__titulo">Lista de estudiantes</h3>
+                <table class="tabla">
+                    <thead>
+                        <tr>
+                            <th class="tabla__encabezado">Carnet</th>
+                            <th class="tabla__encabezado">Nombre</th>
+                            <th class="tabla__encabezado">Carrera</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="tabla__celda">20240001</td>
+                            <td class="tabla__celda">Ana Torrez</td>
+                            <td class="tabla__celda">Ingeniería de Sistemas</td>
+                        </tr>
+                        <tr>
+                            <td class="tabla__celda">20240002</td>
+                            <td class="tabla__celda">Luis Mamani</td>
+                            <td class="tabla__celda">Derecho</td>
+                        </tr>
+                        <tr>
+                            <td class="tabla__celda">20240003</td>
+                            <td class="tabla__celda">María Quispe</td>
+                            <td class="tabla__celda">Medicina</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+    
+        </div>
+
+        <div class="pagina" id="carreras">
+            <section class="bienvenida">
+                <h2 class="bienvenida__titulo">Carreras</h2>
+            </section>
+
+            <section class="estadisticas">
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Carreras</p>
+                    <p class="estadisticas__numero">12</p>
+                </article>
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Estudiantes</p>
+                    <p class="estadisticas__numero">2486</p>
+                </article>
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Docentes</p>
+                    <p class="estadisticas__numero">87</p>
+                </article>
+
+            </section>
+
+            <section class="seccion">
+                <h3 class="seccion__titulo">Registrar carrera</h3>
+                <form class="formulario" action="#">
+
+                    <div class="formulario__campo">
+                        <label class="formulario__etiqueta" for="car-nombre">Nombre de la carrera</label>
+                        <input class="formulario__entrada" type="text" id="car-nombre" placeholder="Ej: Contaduría Pública">
+                    </div>
+
+                    <div class="formulario__campo">
+                        <label class="formulario__etiqueta" for="car-duracion">Duración en años</label>
+                        <input class="formulario__entrada" type="number" id="car-duracion" placeholder="Ej: 5">
+                    </div>
+
+                    <button class="formulario__boton" type="submit">Registrar</button>
+                </form>
+            </section>
+
+            <section class="seccion">
+                <h3 class="seccion__titulo">Lista de carreras</h3>
+                <table class="tabla">
+                    <thead>
+                        <tr>
+                            <th class="tabla__encabezado">Código</th>
+                            <th class="tabla__encabezado">Carrera</th>
+                            <th class="tabla__encabezado">Duración</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="tabla__celda">SIS</td>
+                            <td class="tabla__celda">Ingeniería de Sistemas</td>
+                            <td class="tabla__celda">5 años</td>
+                        </tr>
+                        <tr>
+                            <td class="tabla__celda">DER</td>
+                            <td class="tabla__celda">Derecho</td>
+                            <td class="tabla__celda">5 años</td>
+                        </tr>
+                        <tr>
+                            <td class="tabla__celda">MED</td>
+                            <td class="tabla__celda">Medicina</td>
+                            <td class="tabla__celda">6 años</td>
+                        </tr>
+                        <tr>
+                            <td class="tabla__celda">ADM</td>
+                            <td class="tabla__celda">Administración</td>
+                            <td class="tabla__celda">4 años</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+    
+        </div>
+
+        <div class="pagina" id="inscripciones">
+            <section class="bienvenida">
+                <h2 class="bienvenida__titulo">Inscripciones</h2>
+            </section>
+
+            <section class="estadisticas">
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Inscripciones</p>
+                    <p class="estadisticas__numero">356</p>
+                </article>
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Estudiantes</p>
+                    <p class="estadisticas__numero">2486</p>
+                </article>
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Carreras</p>
+                    <p class="estadisticas__numero">12</p>
+                </article>
+
+            </section>
+
+            <section class="seccion">
+                <h3 class="seccion__titulo">Nueva inscripción</h3>
+                <form class="formulario" action="#">
+
+                    <div class="formulario__campo">
+                        <label class="formulario__etiqueta" for="ins-estudiante">Estudiante</label>
+                        <input class="formulario__entrada" type="text" id="ins-estudiante" placeholder="Ej: Ana Torrez">
+                    </div>
+
+                    <div class="formulario__campo">
+                        <label class="formulario__etiqueta" for="ins-carrera">Carrera</label>
+                        <select class="formulario__entrada" id="ins-carrera"><option>Ingeniería de Sistemas</option><option>Derecho</option><option>Medicina</option><option>Administración</option></select>
+                    </div>
+
+                    <div class="formulario__campo">
+                        <label class="formulario__etiqueta" for="ins-fecha">Fecha</label>
+                        <input class="formulario__entrada" type="date" id="ins-fecha">
+                    </div>
+
+                    <button class="formulario__boton" type="submit">Inscribir</button>
+                </form>
+            </section>
+
+            <section class="seccion">
+                <h3 class="seccion__titulo">Últimas inscripciones</h3>
+                <table class="tabla">
+                    <thead>
+                        <tr>
+                            <th class="tabla__encabezado">Estudiante</th>
+                            <th class="tabla__encabezado">Carrera</th>
+                            <th class="tabla__encabezado">Fecha</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="tabla__celda">Ana Torrez</td>
+                            <td class="tabla__celda">Ingeniería de Sistemas</td>
+                            <td class="tabla__celda">12/11/2026</td>
+                        </tr>
+                        <tr>
+                            <td class="tabla__celda">Luis Mamani</td>
+                            <td class="tabla__celda">Derecho</td>
+                            <td class="tabla__celda">15/11/2026</td>
+                        </tr>
+                        <tr>
+                            <td class="tabla__celda">María Quispe</td>
+                            <td class="tabla__celda">Medicina</td>
+                            <td class="tabla__celda">18/11/2026</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+    
+        </div>
+
+        <div class="pagina" id="reportes">
+            <section class="bienvenida">
+                <h2 class="bienvenida__titulo">Reportes</h2>
+            </section>
+
+            <section class="estadisticas">
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Estudiantes</p>
+                    <p class="estadisticas__numero">2486</p>
+                </article>
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Carreras</p>
+                    <p class="estadisticas__numero">12</p>
+                </article>
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Inscripciones</p>
+                    <p class="estadisticas__numero">356</p>
+                </article>
+
+                <article class="estadisticas__tarjeta">
+                    <p class="estadisticas__etiqueta">Docentes</p>
+                    <p class="estadisticas__numero">87</p>
+                </article>
+
+            </section>
+
+            <section class="seccion">
+                <h3 class="seccion__titulo">Inscripciones por carrera</h3>
+                <table class="tabla">
+                    <thead>
+                        <tr>
+                            <th class="tabla__encabezado">Carrera</th>
+                            <th class="tabla__encabezado">Estudiantes</th>
+                            <th class="tabla__encabezado">Inscripciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="tabla__celda">Ingeniería de Sistemas</td>
+                            <td class="tabla__celda">820</td>
+                            <td class="tabla__celda">120</td>
+                        </tr>
+                        <tr>
+                            <td class="tabla__celda">Derecho</td>
+                            <td class="tabla__celda">610</td>
+                            <td class="tabla__celda">95</td>
+                        </tr>
+                        <tr>
+                            <td class="tabla__celda">Medicina</td>
+                            <td class="tabla__celda">540</td>
+                            <td class="tabla__celda">80</td>
+                        </tr>
+                        <tr>
+                            <td class="tabla__celda">Administración</td>
+                            <td class="tabla__celda">516</td>
+                            <td class="tabla__celda">61</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+    
+        </div>
+
+        <div class="pagina" id="configuracion">
+            <section class="bienvenida">
+                <h2 class="bienvenida__titulo">Configuración</h2>
+            </section>
+
+            <section class="seccion">
+                <h3 class="seccion__titulo">Datos de la institución</h3>
+                <form class="formulario" action="#">
+
+                    <div class="formulario__campo">
+                        <label class="formulario__etiqueta" for="institucion">Nombre de la institución</label>
+                        <input class="formulario__entrada" type="text" id="institucion" placeholder="Ej: Universidad Central">
+                    </div>
+
+                    <div class="formulario__campo">
+                        <label class="formulario__etiqueta" for="contacto">Correo de contacto</label>
+                        <input class="formulario__entrada" type="email" id="contacto" placeholder="Ej: contacto@universidad.edu">
+                    </div>
+
+                    <div class="formulario__campo">
+                        <label class="formulario__etiqueta" for="idioma">Idioma</label>
+                        <select class="formulario__entrada" id="idioma"><option>Español</option><option>Inglés</option></select>
+                    </div>
+
+                    <button class="formulario__boton" type="submit">Guardar cambios</button>
+                </form>
+            </section>
+
+    
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p class="footer__texto">© 2026 Sistema Académico. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

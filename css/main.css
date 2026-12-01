@@ -1,0 +1,169 @@
+.contenido {
+    flex: 1;
+    min-width: 0;
+    padding: 40px;
+    background-color: #f1f5f9;
+}
+
+.bienvenida {
+    margin-bottom: 25px;
+}
+
+.bienvenida__titulo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #1e293b;
+}
+
+.estadisticas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-bottom: 45px;
+}
+
+.estadisticas__tarjeta,
+.accesos__tarjeta {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.estadisticas__tarjeta {
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.estadisticas__etiqueta {
+    font-size: 18px;
+    color: #64748b;
+}
+
+.estadisticas__numero {
+    font-size: 40px;
+    color: #173b78;
+    margin-top: 8px;
+}
+
+.accesos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    max-width: 850px;
+}
+
+.accesos__tarjeta {
+    border-radius: 18px;
+    padding: 30px 24px;
+    text-align: center;
+}
+
+.accesos__titulo {
+    font-size: 24px;
+    font-weight: normal;
+    color: #173b78;
+}
+
+.accesos__texto {
+    font-size: 16px;
+    color: #64748b;
+    margin: 8px 0 20px;
+}
+
+.seccion {
+    max-width: 850px;
+    margin-bottom: 45px;
+    overflow-x: auto;
+}
+
+.seccion__titulo {
+    font-size: 22px;
+    color: #173b78;
+    margin-bottom: 16px;
+}
+
+.formulario {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    border-radius: 18px;
+    padding: 30px 24px;
+}
+
+.formulario__campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.formulario__etiqueta {
+    font-size: 16px;
+    color: #64748b;
+    margin-bottom: 6px;
+}
+
+.formulario__entrada {
+    font-size: 16px;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.formulario__entrada:user-invalid {
+    border-color: #ef4444;
+}
+
+.formulario__entrada:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.tabla__encabezado {
+    text-align: left;
+    padding: 14px 16px;
+    background-color: #173b78;
+    color: white;
+    font-size: 16px;
+}
+
+.tabla__celda {
+    padding: 14px 16px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 16px;
+}
+
+@media (max-width: 1000px) {
+    .estadisticas { grid-template-columns: repeat(2, 1fr); }
+    .accesos { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 650px) {
+    .contenido { padding: 20px; }
+
+    .estadisticas {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .estadisticas__tarjeta { padding: 16px; }
+    .estadisticas__numero { font-size: 30px; }
+}
+
+/* PÁGINA ÚNICA: se muestra una sección a la vez con :target (solo CSS) */
+.pagina {
+    display: none;
+}
+
+.pagina:target,
+.contenido:not(:has(.pagina:target)) #inicio {
+    display: block;
+}

@@ -1,0 +1,15 @@
+.footer {
+    width: 100%;
+    padding: 18px 40px;
+    background-color: #173b78;
+    color: white;
+    text-align: center;
+}
+
+.footer__texto {
+    font-size: 14px;
+}
+
+@media (max-width: 650px) {
+    .footer { padding: 16px 20px; }
+}

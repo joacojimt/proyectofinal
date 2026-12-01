@@ -1,0 +1,35 @@
+/* BOTONES (todos los botones del sistema) */
+.boton,
+.accesos__boton,
+.formulario__boton {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.boton:hover,
+.accesos__boton:hover,
+.formulario__boton:hover {
+    background-color: #1d4ed8;
+}
+
+.boton:active,
+.formulario__boton:active {
+    transform: translateY(1px);
+}
+
+/* Separación respecto al último campo del formulario */
+.formulario__boton {
+    margin-top: 14px;
+}
+
+.accesos__boton {
+    padding: 10px 24px;
+}
